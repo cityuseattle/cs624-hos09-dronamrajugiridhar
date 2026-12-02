@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "cs624"
+assignment: "hos09"
+secret: "piw6c2z1"
+owner:
+  username: "DronamrajuGiridhar"
+  id: 204620380
+  accepted_at: "2026-12-02T03:03:06Z"
+source:
+  owner: "cityuseattle"
+  owner_id: 53064240
+  repo: "CS624-HOS09-Fall"
+  branch: "main"
